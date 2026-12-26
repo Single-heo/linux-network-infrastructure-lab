@@ -27,9 +27,8 @@ The lab also serves as a practical environment for experimenting with Linux serv
 |---|---|
 | Linux | Server administration |
 | Debian | Main Linux environment |
-| Alpine Linux | Lightweight server environment |
+| Ubuntu server | Lightweight server environment|
 | nftables | Firewall and packet filtering |
-| VyOS | Virtual network routing and firewalling |
 | Cisco IOS | Router configuration |
 | EVE-NG | Network emulation |
 | KVM / QEMU | Virtualization |
